@@ -1,12 +1,12 @@
 module github.com/biblioteca/bookkeeper
 
-go 1.26.0
+go 1.27.3
 
 require (
 	github.com/gen2brain/go-unarr v0.2.5
 	github.com/hekmon/go-comicinfo v1.0.0
 	github.com/klippa-app/go-pdfium v1.21.5
-	github.com/maruel/natural v1.3.0
+	github.com/maruel/natural v1.3.1
 	github.com/pirmd/epub v0.3.2
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/image v0.48.0
